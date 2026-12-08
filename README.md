@@ -13,10 +13,11 @@
 - Edge AI on microcontrollers
 
 ### 📈 Activity
-<!-- github-profile-summary-cards -->
-<p align="center">
+
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RobertEiselep&theme=monokai&animation=sequence&duration=10)
- &nbsp;![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RobertEiselep&theme=tokyonight&animation=sequence&duration=10)
- &nbsp;![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RobertEiselep&theme=apprentice&animation=sequence&duration=10&utcOffset=8)
-</p>
+ 
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RobertEiselep&theme=tokyonight&animation=sequence&duration=10)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RobertEiselep&theme=apprentice&animation=sequence&duration=10&utcOffset=8)
+
 
